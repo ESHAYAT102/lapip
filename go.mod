@@ -1,3 +1,3 @@
-module github.com/ESHAYAT102/lapip
+module gitlab.local/eshayat/lapip
 
 go 1.22
