@@ -9,13 +9,13 @@ common passwords as a clean wordlist, one password per line.
 Linux and macOS:
 
 ```sh
-curl -fsSL https://gitlab.local/eshayat/lapip/-/raw/main/scripts/install.sh | sh
+curl -fsSL https://gitlab.eshayat.com/eshayat/lapip/-/raw/main/scripts/install.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://gitlab.local/eshayat/lapip/-/raw/main/scripts/install.ps1 | iex
+irm https://gitlab.eshayat.com/eshayat/lapip/-/raw/main/scripts/install.ps1 | iex
 ```
 
 The binary is installed to `~/.local/bin/lapip` on Linux and macOS, or
@@ -58,13 +58,13 @@ producing 7,722,054 lines including all numeric suffixes and separators.
 Linux and macOS:
 
 ```sh
-curl -fsSL https://gitlab.local/eshayat/lapip/-/raw/main/scripts/uninstall.sh | sh
+curl -fsSL https://gitlab.eshayat.com/eshayat/lapip/-/raw/main/scripts/uninstall.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://gitlab.local/eshayat/lapip/-/raw/main/scripts/uninstall.ps1 | iex
+irm https://gitlab.eshayat.com/eshayat/lapip/-/raw/main/scripts/uninstall.ps1 | iex
 ```
 
 Input is processed as a stream, with a scanner buffer sized for password lines
