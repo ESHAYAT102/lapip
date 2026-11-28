@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$RepoUrl = "https://gitlab.eshayat.com/eshayat/lapip.git"
+$RepoUrl = "https://get.eshayat.com/lapip.git"
 $BinaryName = "lapip.exe"
 $InstallDir = Join-Path $HOME ".local\bin"
 $CloneDir = $null

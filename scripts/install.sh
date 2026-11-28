@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-repo_url="https://gitlab.eshayat.com/eshayat/lapip.git"
+repo_url="https://get.eshayat.com/lapip.git"
 binary_name="lapip"
 install_dir="${XDG_BIN_HOME:-${HOME}/.local/bin}"
 clone_dir=""
