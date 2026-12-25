@@ -4,6 +4,14 @@
 password dump analysis tool. It reads one password per line and writes the most
 common passwords as a clean wordlist, one password per line.
 
+## Before you start
+
+- Only analyze password data you are authorized to handle.
+- Reports contain real passwords from the input. Treat them as carefully as the
+  source file: store both on an encrypted disk and delete them when finished.
+- Never put real input or output in a commit, issue, or screenshot. Use made-up
+  data when reporting a bug.
+
 ## Install
 
 Linux and macOS:
@@ -68,8 +76,7 @@ irm https://get.eshayat.com/lapip/scripts/uninstall.ps1 | iex
 ```
 
 Input is processed as a stream, with a scanner buffer sized for password lines
-up to 16 MiB. The original input is not modified. Use this tool only on
-password data you are authorized to analyze.
+up to 16 MiB. The original input is not modified.
 
 ## Development
 
